@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Space Mark | Civil Engineering</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1e293b;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 10%;
+  background: white;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav h2 {
+  color: #0ea5e9;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #1e293b;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 0 10%;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 10%;
+}
+
+h2 {
+  color: #0ea5e9;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* PROJECTS */
+.projects img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+.contact input, .contact textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #0ea5e9;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Space Mark</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Building the Future with Precision</h1>
+    <p>Professional Civil Engineering Solutions by Space Mark</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Space Mark is a civil engineering company delivering high-quality construction, 
+    structural design, and infrastructure solutions. We focus on innovation, safety, 
+    and efficiency in every project.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Services</h2>
+
+  <div class="services">
+    <div class="card">
+      <h3>Structural Design</h3>
+      <p>Modern and safe structural planning for buildings and infrastructure.</p>
+    </div>
+
+    <div class="card">
+      <h3>Construction Management</h3>
+      <p>End-to-end project supervision ensuring quality and timely delivery.</p>
+    </div>
+
+    <div class="card">
+      <h3>Site Inspection</h3>
+      <p>Professional inspection and risk analysis of construction sites.</p>
+    </div>
+
+    <div class="card">
+      <h3>Consulting</h3>
+      <p>Expert advice for civil engineering and infrastructure projects.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+  <h2>Our Projects</h2>
+  <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Your Email">
+  <textarea rows="5" placeholder="Your Message"></textarea>
+
+  <button>Send Message</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Space Mark | Civil Engineering</p>
+</footer>
+
+</body>
+</html>
